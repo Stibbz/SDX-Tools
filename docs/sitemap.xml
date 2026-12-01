@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://stibbz.github.io/SDX-Tools/docs/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://stibbz.github.io/SDX-Tools/docs/"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://stibbz.github.io/SDX-Tools/docs/nl/"/>
+    </url>
+    <url>
+        <loc>https://stibbz.github.io/SDX-Tools/docs/getting-started/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://stibbz.github.io/SDX-Tools/docs/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://stibbz.github.io/SDX-Tools/docs/nl/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://stibbz.github.io/SDX-Tools/docs/tools/select-by-parameter/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://stibbz.github.io/SDX-Tools/docs/tools/select-by-parameter/"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://stibbz.github.io/SDX-Tools/docs/nl/tools/select-by-parameter/"/>
+    </url>
+    <url>
+        <loc>https://stibbz.github.io/SDX-Tools/docs/nl/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://stibbz.github.io/SDX-Tools/docs/nl/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://stibbz.github.io/SDX-Tools/docs/"/>
+    </url>
+    <url>
+        <loc>https://stibbz.github.io/SDX-Tools/docs/nl/getting-started/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://stibbz.github.io/SDX-Tools/docs/nl/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://stibbz.github.io/SDX-Tools/docs/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://stibbz.github.io/SDX-Tools/docs/nl/tools/select-by-parameter/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://stibbz.github.io/SDX-Tools/docs/nl/tools/select-by-parameter/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://stibbz.github.io/SDX-Tools/docs/tools/select-by-parameter/"/>
+    </url>
+</urlset>
