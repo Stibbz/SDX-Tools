@@ -1,26 +1,26 @@
 {
-  "version": "0.4.9-preview.2",
-  "filesBaseUrl": "https://github.com/Stibbz/SDX-Tools/releases/download/v0.4.9-preview.2",
+  "version": "0.4.9-preview.3",
+  "filesBaseUrl": "https://github.com/Stibbz/SDX-Tools/releases/download/v0.4.9-preview.3",
   "updaterUrl": "https://stibbz.github.io/SDX-Tools/SDX-Updater.ps1",
   "updaterSha256": "155da301c0783b052bc62fb63a5b0dbd50961fecef7af5c4c1b489b6dd864400",
   "assetSha256": {
-    "SDX-2024.dll": "81a6885d4f9e0901aa354da10d109682636faaf0c6abfffadab7cc10218ede12",
+    "SDX-2024.dll": "724b7f3e81c5dfd7e60ce2951abde4a0244391a09042f7e48c5af3b0c51cec85",
     "SDX-2024.addin": "b18192d814197ba28692de4c11783447325a59ec560009940f00be1c973d93b9",
-    "SDX-2025.dll": "10d5bef2921cfa29951bbec30c37d735f8c788624c5ad2422a8dc270a21b4aef",
+    "SDX-2025.dll": "ed0c0e08458345b8f1d1a29e54f765345680cfe56b2f702fc9642bf467d804bd",
     "SDX-2025.addin": "83d277d2bc031da62e6329467a3671cf7911f7deb10334b022c1569e95267a9c",
-    "SDX-2026.dll": "c5cea966026bed6bf721572214f8e65d00f0914f8c059bb1678d1fd864b2f4f9",
+    "SDX-2026.dll": "829aa2354e200a95bb0f6684a918dbc9dd895a47b70fd679bcef186c8639cbc9",
     "SDX-2026.addin": "9902d42c3d81d68c9f2cce03a0a90c2d0ab747bab225c245aca55521b8af8894",
-    "SDX-2027.dll": "994c5d562871491fbe7ca84da39b56cecd4c038b9cfee4d2b848a4535a9fde41",
+    "SDX-2027.dll": "a00178260f7733caa12fbffc463a2aa0d9141ea44cb52d5e983803bb6a2101ff",
     "SDX-2027.addin": "5dade53e71433acf1a4a36f0791efc987d7b0007cc434d7202e6ba63c8958fa0"
   },
   "loaderSha256": {
-    "SDX-Loader-2024.dll": "d76412ce657591c0874e872ab473b23390010cd9b0d229184ce20653bc01e792",
-    "SDX-Loader-2025.dll": "6ab01817435bda92ccd2d9c61accfd8399d1d9e1657db6aaebe4af6b0751647c",
-    "SDX-Loader-2026.dll": "6ab01817435bda92ccd2d9c61accfd8399d1d9e1657db6aaebe4af6b0751647c",
-    "SDX-Loader-2027.dll": "b6b3bba97ffe3c3af298d789e5fde9cadf5abd498bf9852d1277d5c4637f5a8f"
+    "SDX-Loader-2024.dll": "f1314f82c37ef1ad044cec85215c9d36e5b66aae5985c8626b1e0e6b4b17026b",
+    "SDX-Loader-2025.dll": "17bfc1fcd4acc50b04ce71cdefa1e1022cae6cd35540344909fafc3994307bad",
+    "SDX-Loader-2026.dll": "17bfc1fcd4acc50b04ce71cdefa1e1022cae6cd35540344909fafc3994307bad",
+    "SDX-Loader-2027.dll": "4242f950aaa2ce7faedb40aa80911447af7806f47d28785279c76da717ab6714"
   },
-  "releaseZipUrl": "https://github.com/Stibbz/SDX-Tools/releases/download/v0.4.9-preview.2/SDX-Tools-0.4.9-preview.2.zip",
-  "releaseZipSha256": "5584dba2dae8a4a2fc315d659d27625da29d8e10d282452fd40d82afbe6e2820",
+  "releaseZipUrl": "https://github.com/Stibbz/SDX-Tools/releases/download/v0.4.9-preview.3/SDX-Tools-0.4.9-preview.3.zip",
+  "releaseZipSha256": "144dc9defd02d9281e9697ed68ecd97e7f3bb85deb4f103d4f53b72377c5836a",
   "downloadPageUrl": "https://github.com/Stibbz/SDX-Tools/releases/latest",
-  "notes": "### Preferences\n- Tool tiles are grouped into collapsible sections (Look and feel, Always-on, Tools) with search; each section stays collapsed or expanded the way you left it\n- New SDX Settings window: accent colour presets and custom colours, Revit interface and canvas theme switches; the accent is used across all tools\n\n### Template Sync\n- Settings window and sync debug messages\n\n### Fixes\n- Updates are now staged for every installed Revit year\n"
+  "notes": "### Updater\n- Release notes are shown as a formatted document in the update prompt\n\n### Template Sync\n- Sync outcome reporting and debug messages; toasts now stack in a fixed host\n\n### Profiler\n- New developer profiler window that records per-tool command timings\n\n### Icons\n- Ribbon icons are pixel-snapped so 16 and 32 px lines render crisp\n\n### Fixes\n- Staged updates are discarded across all installed Revit years, with clearer staging wording\n\n### Documentation\n- User guides for all Stable tools (English and Dutch) with annotated screenshots, published to the documentation site\r\n"
 }
