@@ -107,14 +107,14 @@
   max-width: 100%;
   margin: 0;
 }
-.md-typeset .sdx-hotspots a {
+.md-typeset .sdx-hotspots a:not(.glightbox) {
   position: absolute;
   border-radius: 8px;
   outline: 2px solid transparent;
   transition: outline-color 0.15s, background 0.15s;
 }
-.md-typeset .sdx-hotspots a:hover,
-.md-typeset .sdx-hotspots a:focus-visible {
+.md-typeset .sdx-hotspots a:not(.glightbox):hover,
+.md-typeset .sdx-hotspots a:not(.glightbox):focus-visible {
   outline-color: var(--md-accent-fg-color);
   background: rgba(74, 163, 239, 0.18);
 }
