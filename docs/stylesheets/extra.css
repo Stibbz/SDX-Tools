@@ -1,0 +1,250 @@
+/* SDX Tools docs - accent and typography */
+:root,
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #1f6fb5;
+  --md-primary-fg-color--light: #4aa3ef;
+  --md-primary-fg-color--dark: #174f82;
+  --md-accent-fg-color: #1f8ae8;
+  --sdx-ui-bg: rgba(31, 111, 181, 0.10);
+  --sdx-ui-border: rgba(31, 111, 181, 0.30);
+  --sdx-ui-fg: #17598f;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #1d2733;
+  --md-primary-fg-color--light: #4aa3ef;
+  --md-primary-fg-color--dark: #141b24;
+  --md-accent-fg-color: #4aa3ef;
+  --sdx-ui-bg: rgba(74, 163, 239, 0.14);
+  --sdx-ui-border: rgba(74, 163, 239, 0.35);
+  --sdx-ui-fg: #8cc6f7;
+}
+
+/* Names that appear in the SDX / Revit interface (buttons, tabs, options):
+   shown as a soft chip instead of plain bold, so they stand out without shouting. */
+.md-typeset strong {
+  font-weight: 600;
+  color: var(--sdx-ui-fg);
+  background: var(--sdx-ui-bg);
+  border: 1px solid var(--sdx-ui-border);
+  border-radius: 0.35em;
+  padding: 0.02em 0.4em;
+  white-space: nowrap;
+  box-decoration-break: clone;
+}
+
+/* Bold inside headings, tables header and admonition titles stays plain. */
+.md-typeset h1 strong,
+.md-typeset h2 strong,
+.md-typeset h3 strong,
+.md-typeset th strong,
+.md-typeset .admonition-title strong {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: inherit;
+}
+
+/* Headings */
+.md-typeset h1 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.8em;
+}
+.md-typeset h2 {
+  font-weight: 650;
+  margin-top: 2em;
+  padding-bottom: 0.25em;
+  border-bottom: 2px solid var(--sdx-ui-border);
+}
+
+/* Screenshots */
+.md-typeset img {
+  border-radius: 10px;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+  display: block;
+  margin: 1.2em auto;
+  max-width: min(100%, 560px);
+  height: auto;
+}
+
+/* Tables */
+.md-typeset table:not([class]) {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  box-shadow: none;
+}
+.md-typeset table:not([class]) th {
+  background: var(--sdx-ui-bg);
+}
+
+/* Numbered steps: a little more air */
+.md-typeset ol > li { margin-bottom: 0.6em; }
+
+/* Inline code (transaction names, file names) */
+.md-typeset code {
+  border-radius: 0.3em;
+}
+
+/* Caption-style italic lines under screenshots */
+.md-typeset img + em, .md-typeset p > em:only-child {
+  display: block;
+  text-align: center;
+  font-size: 0.85em;
+  opacity: 0.75;
+}
+
+/* Clickable screenshot: invisible links laid over the image, positioned in percent. */
+.md-typeset .sdx-hotspots {
+  position: relative;
+  max-width: 100%;
+  margin: 1.2em 0;
+}
+.md-typeset .sdx-hotspots p { margin: 0; }
+.md-typeset .sdx-hotspots img {
+  max-width: 100%;
+  margin: 0;
+}
+.md-typeset .sdx-hotspots a {
+  position: absolute;
+  border-radius: 8px;
+  outline: 2px solid transparent;
+  transition: outline-color 0.15s, background 0.15s;
+}
+.md-typeset .sdx-hotspots a:hover,
+.md-typeset .sdx-hotspots a:focus-visible {
+  outline-color: var(--md-accent-fg-color);
+  background: rgba(74, 163, 239, 0.18);
+}
+
+/* Numbered step badges and documentation components share annotate.py's SDX marker style. */
+:root { --sdx-badge: #0078D4; --sdx-radius: 6px; }
+
+/* Only unclassed top-level ordered lists become step lists; nested lists and admonitions remain native. */
+.md-typeset > ol:not([class]) {
+  list-style: none;
+  counter-reset: sdx-step;
+  padding-left: 0;
+  margin-left: 0;
+}
+.md-typeset > ol:not([class]) > li {
+  counter-increment: sdx-step;
+  position: relative;
+  padding-left: 2.6rem;
+  margin-bottom: 1.1em;
+  min-height: 1.9rem;
+}
+.md-typeset > ol:not([class]) > li::before {
+  content: counter(sdx-step);
+  position: absolute;
+  left: 0;
+  top: 0.05rem;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 50%;
+  background: var(--sdx-badge);
+  color: #fff;
+  font: 700 0.8rem/1.7rem var(--md-text-font-family, sans-serif);
+  text-align: center;
+  box-shadow: 0 0 0 2px #fff, 0 0 0 3px rgba(21, 24, 29, 0.55), 0 2px 5px rgba(0, 0, 0, 0.35);
+}
+[data-md-color-scheme="slate"] .md-typeset > ol:not([class]) > li::before {
+  box-shadow: 0 0 0 2px #fff, 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+.md-typeset > ol:not([class]) > li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 0.84rem;
+  top: 2rem;
+  bottom: -0.6rem;
+  width: 2px;
+  background: var(--sdx-ui-border);
+}
+
+/* Inline references to a numbered screenshot marker. */
+.mk {
+  display: inline-block;
+  min-width: 1.35em;
+  height: 1.35em;
+  line-height: 1.35em;
+  border-radius: 50%;
+  background: var(--sdx-badge);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.8em;
+  text-align: center;
+  box-shadow: 0 0 0 1.5px #fff;
+}
+
+/* Admonitions: SDX accent bar without a heavy header band. */
+.md-typeset .admonition,
+.md-typeset details {
+  border: 0;
+  border-left: 4px solid var(--sdx-badge);
+  border-radius: var(--sdx-radius);
+  box-shadow: none;
+  background: var(--sdx-ui-bg);
+}
+.md-typeset .admonition-title,
+.md-typeset summary { background: transparent; font-weight: 650; }
+.md-typeset .admonition.warning { border-left-color: #E8B341; background: rgba(232, 179, 65, 0.12); }
+.md-typeset .admonition.danger { border-left-color: #FF8A80; background: rgba(255, 138, 128, 0.12); }
+.md-typeset .admonition.tip { border-left-color: #6FC78C; background: rgba(111, 199, 140, 0.12); }
+
+/* Compact tool facts block directly below the page title. */
+.md-typeset .sdx-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.6rem;
+  margin: 1rem 0 1.6rem;
+}
+.md-typeset .sdx-facts > div {
+  background: var(--sdx-ui-bg);
+  border: 1px solid var(--sdx-ui-border);
+  border-radius: var(--sdx-radius);
+  padding: 0.55rem 0.8rem;
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+.md-typeset .sdx-facts > div > span {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sdx-ui-fg);
+  margin-bottom: 0.15rem;
+}
+
+/* Keyboard keys emitted by pymdownx.keys. */
+.md-typeset kbd,
+.md-typeset .keys kbd {
+  font-family: var(--md-code-font-family);
+  font-size: 0.8em;
+  padding: 0.05em 0.5em;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  box-shadow: none;
+}
+
+/* Figures support captions and glightbox-linked screenshots. */
+.md-typeset figure { margin: 1.4em auto; text-align: center; }
+.md-typeset figure img { margin: 0 auto; }
+.md-typeset figcaption {
+  font-size: 0.8rem;
+  color: var(--md-default-fg-color--light);
+  margin-top: 0.5rem;
+}
+.md-typeset figcaption .mk { margin-right: 0.25em; }
+.md-typeset a.glightbox img { cursor: zoom-in; }
+.md-typeset img[src$="@2x.png"],
+.md-typeset img.shot { max-width: min(100%, 560px); }
+
+/* Reading width and heading anchors. */
+.md-grid { max-width: 66rem; }
+.md-typeset h2 { scroll-margin-top: 4rem; }
