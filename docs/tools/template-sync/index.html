@@ -2250,9 +2250,9 @@
 <h2 id="step-by-step">Step by step<a class="headerlink" href="#step-by-step" title="Anchor link to this section">¶</a></h2>
 <ol>
 <li>On the <strong>SDX</strong> tab, open <strong>View Settings</strong> and click <strong>Template Sync</strong>. Select a set on the left to edit it, or click <strong>+ New set</strong> to start a new one. (Marker 1.)</li>
-<li>For a new set, enter a <strong>Name</strong>, search and select at least two templates, then click <strong>Create set</strong>. If their settings differ, choose the value to use for each setting. For an existing set, use its <strong>Filters</strong>, <strong>Imported categories</strong>, <strong>Model categories</strong>, and <strong>Annotation categories</strong> tabs. (Marker 2.)</li>
+<li>For a new set, enter a <strong>Name</strong>, search and select at least two templates, then click <strong>Create set</strong>. If their settings differ, choose the value to use for each setting. When a filter is applied on only one template, each row offers <strong>Make Synced: take on the settings from the set - &lt;value&gt;</strong> and <strong>Make Exclusion: this template keeps its own setting</strong>; other rows list every available value. Use the bottom-left <strong>Sync all</strong> button to make every row synced, or <strong>Exclude all</strong> to make every row an exclusion where possible. For an existing set, use its <strong>Filters</strong>, <strong>Imported categories</strong>, <strong>Model categories</strong>, and <strong>Annotation categories</strong> tabs. (Marker 2.)</li>
 <li>In <strong>Filters</strong>, use <strong>Add...</strong> or <strong>Remove...</strong> to change the set's templates or filters. Make a filter different on one template by dragging it from <strong>Filters not synced</strong> to that template or to <strong>Define Exclusions</strong>. Use <strong>Make Exclusion</strong> or <strong>Make Synced</strong> on a filter or category row to change whether it is shared. (Marker 3.)</li>
-<li>Review the pending changes and click <strong>Apply</strong>. Click the set's status tag to pause or resume syncing, or click <strong>Delete set...</strong> to remove the set. Click the gear next to <strong>Settings</strong> to choose notification detail. (Marker 4.)</li>
+<li>Review the pending changes and click <strong>Apply</strong>. Click the set's status tag to pause or resume syncing, or click <strong>Delete set...</strong> to remove the set. To choose notification detail, open the SDX <strong>Preferences</strong> window and click the settings button on the <strong>Template Sync</strong> tile. (Marker 4.)</li>
 </ol>
 <figure>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/template-sync/01-interface.png" data-desc-position="bottom"><img alt="Template Sync editor showing the set list, tabs, filter exclusion areas, and Apply button. Markers 1-4 correspond to the same-numbered step actions above." class="shot" src="../../assets/template-sync/01-interface.png"></a></p>
@@ -2278,7 +2278,7 @@
 <tr>
 <td>Set list and status tag</td>
 <td>First set selected; new sets sync by default</td>
-<td>Select a set to edit it. Click its status tag to pause or resume syncing; this is staged until <strong>Apply</strong>. <strong>Out of sync</strong> means SDX needs a value choice or another condition resolved.</td>
+<td>Select a set to edit it. Opening a set shows a short loading popup with an accent bar; the first open can take a few seconds. Afterward, its cached settings make switching sets and tabs fast. The cache clears after <strong>Apply</strong> or <strong>Discard</strong>. Click its status tag to pause or resume syncing; this is staged until <strong>Apply</strong>. <strong>Out of sync</strong> means SDX needs a value choice or another condition resolved.</td>
 </tr>
 <tr>
 <td><strong>Filters</strong> tab: <strong>Add...</strong>, <strong>Remove...</strong>, <strong>Make Exclusion</strong>, <strong>Make Synced</strong>, drag-and-drop panes</td>
@@ -2301,14 +2301,14 @@
 <td><strong>Apply</strong> writes staged edits and syncs affected enabled sets. <strong>Cancel</strong> closes and asks before discarding pending changes. <strong>Delete set...</strong> stages removal of the sharing relationship, not the templates.</td>
 </tr>
 <tr>
-<td>Gear button, <strong>Settings</strong></td>
+<td><strong>Template Sync</strong> tile settings button in <strong>Preferences</strong></td>
 <td><strong>Info</strong></td>
 <td>Choose <strong>Off</strong>, <strong>Info</strong>, or <strong>Debug</strong> notification detail. This preference is saved immediately for you and does not wait for <strong>Apply</strong>.</td>
 </tr>
 </tbody>
 </table>
 <h2 id="what-you-will-see">What you will see<a class="headerlink" href="#what-you-will-see" title="Anchor link to this section">¶</a></h2>
-<p>If members change the same setting differently, the set shows <strong>Out of sync</strong>. Click <strong>Apply</strong> and choose the value every template should use. Imported categories are opt-in; model and annotation categories sync by default. Filters can be excluded per template.</p>
+<p>If members change the same setting differently, the set shows <strong>Out of sync</strong>. Click <strong>Apply</strong> and choose the value every template should use. For a filter applied on only one template, choose whether to sync that template to the set's value or keep its own setting; the <strong>Sync all</strong> and <strong>Exclude all</strong> buttons apply those choices across the rows where possible. Imported categories are opt-in; model and annotation categories sync by default. Filters can be excluded per template.</p>
 <p>A successful <strong>Apply</strong> creates one undo entry named <code>SDX - Template Sync</code> and closes the window. If Revit blocks a write or sync, SDX explains the issue; changes already written remain, and the window stays open so you can retry. Closing with pending edits asks whether to discard them. Normal template edits can also start syncing when the window is closed.</p>
 <h2 id="tips-and-examples">Tips and examples<a class="headerlink" href="#tips-and-examples" title="Anchor link to this section">¶</a></h2>
 <ul>

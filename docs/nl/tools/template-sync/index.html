@@ -2250,9 +2250,9 @@
 <h2 id="stap-voor-stap">Stap voor stap<a class="headerlink" href="#stap-voor-stap" title="Anchor link to this section">¶</a></h2>
 <ol>
 <li>Open op de <strong>SDX</strong>-tab <strong>View Settings</strong> en klik op <strong>Template Sync</strong>. Selecteer links een set om die te bewerken, of klik op <strong>+ New set</strong> om een nieuwe set te maken. (Markering 1.)</li>
-<li>Voer voor een nieuwe set een <strong>Name</strong> in, zoek templates, selecteer er minstens twee en klik op <strong>Create set</strong>. Als hun instellingen verschillen, kies je per instelling welke waarde moet worden gebruikt. Gebruik bij een bestaande set de tabs <strong>Filters</strong>, <strong>Imported categories</strong>, <strong>Model categories</strong> en <strong>Annotation categories</strong>. (Markering 2.)</li>
+<li>Voer voor een nieuwe set een <strong>Name</strong> in, zoek templates, selecteer er minstens twee en klik op <strong>Create set</strong>. Als hun instellingen verschillen, kies je per instelling welke waarde moet worden gebruikt. Wanneer een filter maar op één template is toegepast, biedt elke regel <strong>Make Synced: take on the settings from the set - &lt;value&gt;</strong> en <strong>Make Exclusion: this template keeps its own setting</strong>; andere regels tonen alle beschikbare waarden. Gebruik linksonder <strong>Sync all</strong> om elke regel te synchroniseren, of <strong>Exclude all</strong> om waar mogelijk elke regel uit te sluiten. Gebruik bij een bestaande set de tabs <strong>Filters</strong>, <strong>Imported categories</strong>, <strong>Model categories</strong> en <strong>Annotation categories</strong>. (Markering 2.)</li>
 <li>Gebruik in <strong>Filters</strong> <strong>Add...</strong> of <strong>Remove...</strong> om de templates of filters van de set te wijzigen. Sleep een filter van <strong>Filters not synced</strong> naar een template of naar <strong>Define Exclusions</strong> om het filter op die template anders te houden. Gebruik <strong>Make Exclusion</strong> of <strong>Make Synced</strong> op een filter- of categoryregel om te wijzigen of die wordt gedeeld. (Markering 3.)</li>
-<li>Controleer de wijzigingen en klik op <strong>Apply</strong>. Klik op de statustag van een set om synchronisatie te pauzeren of te hervatten, of klik op <strong>Delete set...</strong> om de set te verwijderen. Klik op het tandwiel naast <strong>Settings</strong> om de hoeveelheid meldingsdetails te kiezen. (Markering 4.)</li>
+<li>Controleer de wijzigingen en klik op <strong>Apply</strong>. Klik op de statustag van een set om synchronisatie te pauzeren of te hervatten, of klik op <strong>Delete set...</strong> om de set te verwijderen. Open het SDX-venster <strong>Preferences</strong> en klik op de instellingenknop op de tegel <strong>Template Sync</strong> om de hoeveelheid meldingsdetails te kiezen. (Markering 4.)</li>
 </ol>
 <figure>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/template-sync/01-interface.png" data-desc-position="bottom"><img alt="De Template Sync-editor met de setlijst, tabs, filter-uitzonderingspanelen en Apply-knop. Markeringen 1-4 verwijzen naar de gelijkgenummerde acties hierboven." class="shot" src="../../../assets/template-sync/01-interface.png"></a></p>
@@ -2278,7 +2278,7 @@
 <tr>
 <td>Setlijst en statustag</td>
 <td>Eerste set geselecteerd; nieuwe sets synchroniseren standaard</td>
-<td>Selecteer een set om die te bewerken. Klik op de statustag om synchronisatie te pauzeren of te hervatten; dit blijft in behandeling tot <strong>Apply</strong>. <strong>Out of sync</strong> betekent dat SDX een waardekeuze of een andere oplossing nodig heeft.</td>
+<td>Selecteer een set om die te bewerken. Bij het openen van een set verschijnt kort een laadvenster met een accentbalk; de eerste keer laden kan enkele seconden duren. Daarna zorgen de gecachete instellingen ervoor dat wisselen tussen sets en tabs snel gaat. De cache wordt gewist na <strong>Apply</strong> of <strong>Discard</strong>. Klik op de statustag om synchronisatie te pauzeren of te hervatten; dit blijft in behandeling tot <strong>Apply</strong>. <strong>Out of sync</strong> betekent dat SDX een waardekeuze of een andere oplossing nodig heeft.</td>
 </tr>
 <tr>
 <td>Tab <strong>Filters</strong>: <strong>Add...</strong>, <strong>Remove...</strong>, <strong>Make Exclusion</strong>, <strong>Make Synced</strong>, sleepvakken</td>
@@ -2301,14 +2301,14 @@
 <td><strong>Apply</strong> schrijft de klaargezette wijzigingen en synchroniseert betrokken ingeschakelde sets. <strong>Cancel</strong> sluit het venster en vraagt of je wijzigingen wilt weggooien. <strong>Delete set...</strong> zet het verwijderen van de deelrelatie klaar, niet het verwijderen van de templates.</td>
 </tr>
 <tr>
-<td>Tandwielknop, <strong>Settings</strong></td>
+<td>Instellingenknop op de tegel <strong>Template Sync</strong> in <strong>Preferences</strong></td>
 <td><strong>Info</strong></td>
 <td>Kies <strong>Off</strong>, <strong>Info</strong> of <strong>Debug</strong> voor het meldingsdetail. Deze voorkeur wordt meteen voor jou opgeslagen en hoeft niet op <strong>Apply</strong> te wachten.</td>
 </tr>
 </tbody>
 </table>
 <h2 id="wat-je-ziet">Wat je ziet<a class="headerlink" href="#wat-je-ziet" title="Anchor link to this section">¶</a></h2>
-<p>Als leden dezelfde instelling verschillend wijzigen, krijgt de set de status <strong>Out of sync</strong>. Klik op <strong>Apply</strong> en kies de waarde die voor alle templates moet gelden. Imported categories zijn opt-in; model- en annotation categories worden standaard gesynchroniseerd. Filters kunnen per template worden uitgesloten.</p>
+<p>Als leden dezelfde instelling verschillend wijzigen, krijgt de set de status <strong>Out of sync</strong>. Klik op <strong>Apply</strong> en kies de waarde die voor alle templates moet gelden. Kies bij een filter dat maar op één template is toegepast of die template de waarde van de set overneemt of de eigen instelling behoudt; met <strong>Sync all</strong> en <strong>Exclude all</strong> pas je die keuzes waar mogelijk op alle regels toe. Imported categories zijn opt-in; model- en annotation categories worden standaard gesynchroniseerd. Filters kunnen per template worden uitgesloten.</p>
 <p>Een geslaagde <strong>Apply</strong> maakt één undo-stap met de naam <code>SDX - Template Sync</code> en sluit het venster. Als Revit een wijziging of synchronisatie blokkeert, legt SDX het probleem uit. Reeds weggeschreven wijzigingen blijven behouden en het venster blijft open zodat je het opnieuw kunt proberen. Sluiten met niet-toegepaste wijzigingen geeft de keuze om die weg te gooien. Gewone wijzigingen aan templates kunnen ook synchronisatie starten wanneer het venster gesloten is.</p>
 <h2 id="tips-en-voorbeelden">Tips en voorbeelden<a class="headerlink" href="#tips-en-voorbeelden" title="Anchor link to this section">¶</a></h2>
 <ul>
