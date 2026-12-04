@@ -2333,7 +2333,7 @@
 <h2 id="caveats-and-troubleshooting">Caveats and troubleshooting<a class="headerlink" href="#caveats-and-troubleshooting" title="Anchor link to this section">¶</a></h2>
 <ul>
 <li>If the configured family or saved type is unavailable, the tool reports that no changes were made. Load the family into the project or use Shift-click settings to choose a family and type that are already loaded. A family that is not curve-based cannot be stretched along the crop edge and is rejected.</li>
-<li>Text and tags are not treated as crossing geometry. For some elements without usable geometry, the tool checks their view bounding box instead. Linked-model geometry is considered when Revit exposes it in the view.</li>
+<li>Text, tags and level lines are not treated as crossing geometry. For some elements without usable geometry, the tool checks their view bounding box instead. Linked-model geometry is considered when Revit exposes it in the view.</li>
 <li>Shape-edited and split crop regions are supported. Views with inactive crop regions are skipped.</li>
 <li>All settings use model millimeters. <strong>Meet at a corner within</strong> and <strong>Bridge a lone crossing across</strong> are visible and saved, but currently do not affect placement.</li>
 </ul>
