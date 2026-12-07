@@ -1,26 +1,26 @@
 {
-  "version": "0.4.9-preview.4",
-  "filesBaseUrl": "https://github.com/Stibbz/SDX-Tools/releases/download/v0.4.9-preview.4",
+  "version": "0.4.9-preview.5",
+  "filesBaseUrl": "https://github.com/Stibbz/SDX-Tools/releases/download/v0.4.9-preview.5",
   "updaterUrl": "https://stibbz.github.io/SDX-Tools/SDX-Updater.ps1",
   "updaterSha256": "155da301c0783b052bc62fb63a5b0dbd50961fecef7af5c4c1b489b6dd864400",
   "assetSha256": {
-    "SDX-2024.dll": "331cf201c5d30b6b57ad1912e644d495da53b59c2ba7bd8fd992fddffad26872",
+    "SDX-2024.dll": "e4df7a89484082736fde081b9773adfbab3aaa820294bb9f4898cb05624a22c1",
     "SDX-2024.addin": "b18192d814197ba28692de4c11783447325a59ec560009940f00be1c973d93b9",
-    "SDX-2025.dll": "996e5c8fa5d236eefc4071ea953466c894c2ff8d8ace490411930ba3c8e2dc58",
+    "SDX-2025.dll": "9a75e1fcfb15adab1ad62ff9571577c4530246d4dd96c03bd547e429ab71e9ba",
     "SDX-2025.addin": "83d277d2bc031da62e6329467a3671cf7911f7deb10334b022c1569e95267a9c",
-    "SDX-2026.dll": "010b5fbc44cc246a2b6ce14f369d0f152565dd4e041b46c09f7cb9b9cfaa305e",
+    "SDX-2026.dll": "17da50ecd0d900127329d42ee562a63ed851f96b57bc8ded7d6e50ec94a9097e",
     "SDX-2026.addin": "9902d42c3d81d68c9f2cce03a0a90c2d0ab747bab225c245aca55521b8af8894",
-    "SDX-2027.dll": "7399cabf8237ce5c5803cb96b361d25cd06345cdcae7b51b405cd56c3ca1f90c",
+    "SDX-2027.dll": "b2e098754266d05023fc277e4a50644ecf6455bb333ed5ecfc101b0700065531",
     "SDX-2027.addin": "5dade53e71433acf1a4a36f0791efc987d7b0007cc434d7202e6ba63c8958fa0"
   },
   "loaderSha256": {
-    "SDX-Loader-2024.dll": "cfa9e903c292db0de36297fc96471902274e02087341cddcae51c4060bd322b7",
-    "SDX-Loader-2025.dll": "7cb882f648200a14a5038c406c87206bbb36a29e2f5e86f090a1172791139b59",
-    "SDX-Loader-2026.dll": "7cb882f648200a14a5038c406c87206bbb36a29e2f5e86f090a1172791139b59",
-    "SDX-Loader-2027.dll": "02664c4ac3f7507003b20e380b6c72e99ad52f3e263e265412f9f7f9a55b1552"
+    "SDX-Loader-2024.dll": "9f341442ef207cd478b3198f92f52912024147c36124248208ac18221f594f59",
+    "SDX-Loader-2025.dll": "7e05c7106790e5cdac05604662493541ce1e1c30ab34f9dd6016c066130f7edc",
+    "SDX-Loader-2026.dll": "7e05c7106790e5cdac05604662493541ce1e1c30ab34f9dd6016c066130f7edc",
+    "SDX-Loader-2027.dll": "e995761a6ab3f1a65a26a85e0e0dc57d8227d5081a115fa579c3020685c93b52"
   },
-  "releaseZipUrl": "https://github.com/Stibbz/SDX-Tools/releases/download/v0.4.9-preview.4/SDX-Tools-0.4.9-preview.4.zip",
-  "releaseZipSha256": "66aef099f2726545b0821e7c7d0727e2fd0a2b31835dbf0856a92b26ab9b9f67",
+  "releaseZipUrl": "https://github.com/Stibbz/SDX-Tools/releases/download/v0.4.9-preview.5/SDX-Tools-0.4.9-preview.5.zip",
+  "releaseZipSha256": "5c6fa2a1479ecedc1d182122b4e9807809822335a56f1bd421514edc0d814b48",
   "downloadPageUrl": "https://github.com/Stibbz/SDX-Tools/releases/latest",
-  "notes": "### Template Sync\n- Settings moved from the window cog to the Template Sync tile in Preferences\n- Value picker choices are named **Make Synced** and **Make Exclusion**, with **Sync all** and **Exclude all** buttons\n- Faster editor: document reads are cached, the editor refreshes in place after edits, long lists are virtualized and a loading popup shows progress\n\n### Updater\n- SDX offers to stage an available update when Revit closes; this can be turned off in SDX Settings\n\n### Documentation\n- New and refreshed tool screenshots with captions in English and Dutch\r\n"
+  "notes": "### Breakline\n- The merge gap is now set in paper millimetres and scales with the view scale\n- Falls back to the element bounding box when its geometry has no crossing at a crop edge, so elevations and sections get a breakline\n- Ignores level lines, spot elevations, spot coordinates, slopes with their leaders, and CAD imports inside linked models\n- Faster, with a loading popup\n\n### Performance\n- Loading popups and fewer repeated scans in Model Health, Filter by Parameter, Select by Parameter, Select by Family, Find Replace, Join All / Unjoin All (with progress), Phase Parameter Sync, View Templates (Diff, Snapshot, V/G Manager), Viewport Organizer, Tag CAD Layers, Ref Sections, Template Activity Checker, Batch Link Files, CAD Layer Manager, Align Viewports, Perp Sections, Match Sheet Positions, Detail Lines Length and Unhide All\n- Project tab colours update layout less often\n\n### Fixes\n- Toast notifications sit at the correct distance from the bottom edge"
 }
