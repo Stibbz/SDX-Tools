@@ -2232,7 +2232,7 @@
 <li>Run the tool again after changing the geometry or settings. Existing instances of the configured family in the processed views are replaced.</li>
 </ol>
 <h2 id="options">Options<a class="headerlink" href="#options" title="Anchor link to this section">¶</a></h2>
-<p>All distances are in model millimeters and are not multiplied by view scale. Defaults are shown below; settings are saved per Windows user and reused across projects, not stored in the project.</p>
+<p>All distances are in model millimeters and are not multiplied by view scale, except <strong>Merge gap</strong>, which is in paper millimeters and is multiplied by the view scale. Defaults are shown below; settings are saved per Windows user and reused across projects, not stored in the project.</p>
 <table>
 <thead>
 <tr>
@@ -2275,9 +2275,9 @@
 </tr>
 <tr>
 <td style="text-align: right;">3</td>
-<td><strong>Crossings share a line within</strong></td>
-<td style="text-align: right;">1000 mm</td>
-<td>Crossings within this gap are grouped into one breakline.</td>
+<td><strong>Merge gap</strong> (paper mm, scales with view)</td>
+<td style="text-align: right;">15 mm</td>
+<td>Measured on the sheet and multiplied by the view scale (15 mm at 1:1000 = 15 m in the model). Crossings within this gap are grouped into one breakline.</td>
 </tr>
 <tr>
 <td style="text-align: right;">—</td>
@@ -2314,7 +2314,7 @@
 <figure>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/breakline/01-interface.png" data-desc-position="bottom"><img alt="Breakline settings dialog with family and type selectors, six distance fields, diagrams, and Save button" class="shot" src="../../assets/breakline/01-interface.png"></a></p>
 <figcaption>
-<p>Markers: 1 is <strong>Detail item family</strong>, 2 is <strong>Offset inside crop edge</strong>, 3 is <strong>Crossings share a line within</strong>, and 4 is <strong>Save</strong>.</p>
+<p>Markers: 1 is <strong>Detail item family</strong>, 2 is <strong>Offset inside crop edge</strong>, 3 is <strong>Merge gap</strong>, and 4 is <strong>Save</strong>.</p>
 </figcaption>
 </figure>
 <h2 id="what-you-will-see">What you will see<a class="headerlink" href="#what-you-will-see" title="Anchor link to this section">¶</a></h2>
@@ -2327,7 +2327,7 @@
 <h2 id="tips-and-examples">Tips and examples<a class="headerlink" href="#tips-and-examples" title="Anchor link to this section">¶</a></h2>
 <ul>
 <li>Hold <kbd>Shift</kbd> while clicking <strong>Breakline</strong> whenever you need to change the family, type, or placement distances.</li>
-<li>Test the distance values in a view at the intended scale. They are model distances, so they can look different on paper in views at different scales.</li>
+<li>Test the distance values in a view at the intended scale. Apart from <strong>Merge gap</strong>, they are model distances, so they can look different on paper in views at different scales. <strong>Merge gap</strong> follows the view scale, so one value works across scales. A value saved by an older version, when it was a model distance, is reset to the default.</li>
 <li>Run the tool again after changing geometry; it replaces the configured family's previous breaklines in the views it processes.</li>
 </ul>
 <h2 id="caveats-and-troubleshooting">Caveats and troubleshooting<a class="headerlink" href="#caveats-and-troubleshooting" title="Anchor link to this section">¶</a></h2>
@@ -2335,7 +2335,7 @@
 <li>If the configured family or saved type is unavailable, the tool reports that no changes were made. Load the family into the project or use Shift-click settings to choose a family and type that are already loaded. A family that is not curve-based cannot be stretched along the crop edge and is rejected.</li>
 <li>Text, tags, spot elevations/coordinates/slopes (with their leaders) and level lines are not treated as crossing geometry. For some elements without usable geometry, the tool checks their view bounding box instead. Linked-model geometry is considered when Revit exposes it in the view; CAD imports inside a linked model are ignored.</li>
 <li>Shape-edited and split crop regions are supported. Views with inactive crop regions are skipped.</li>
-<li>All settings use model millimeters. <strong>Meet at a corner within</strong> and <strong>Bridge a lone crossing across</strong> are visible and saved, but currently do not affect placement.</li>
+<li>All settings use model millimeters, except <strong>Merge gap</strong>, which uses paper millimeters. <strong>Meet at a corner within</strong> and <strong>Bridge a lone crossing across</strong> are visible and saved, but currently do not affect placement.</li>
 </ul>
 <h2 id="related-tools">Related tools<a class="headerlink" href="#related-tools" title="Anchor link to this section">¶</a></h2>
 <ul>
