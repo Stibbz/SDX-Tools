@@ -11,7 +11,7 @@
         <link rel="prev" href="../template-activity-checker/">
       
       
-        <link rel="next" href="../detail-lines-length/">
+        <link rel="next" href="../model-performance/">
       
       
         
@@ -22,11 +22,11 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Profiler - SDX Tools</title>
+        <title>Addin Profiler - SDX Tools</title>
       
     
     
@@ -54,7 +54,7 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -89,7 +89,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#profiler" class="md-skip">
+        <a href="#addin-profiler" class="md-skip">
           Skip to content
         </a>
       
@@ -125,7 +125,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Profiler
+              Addin Profiler
             
           </span>
         </div>
@@ -908,6 +908,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1608,7 +1612,7 @@
   <span class="md-ellipsis">
     
   
-    Model Health
+    Model Hygiene
   
 
     
@@ -1673,7 +1677,7 @@
   <span class="md-ellipsis">
     
   
-    Profiler
+    Addin Profiler
   
 
     
@@ -1691,7 +1695,7 @@
   <span class="md-ellipsis">
     
   
-    Profiler
+    Addin Profiler
   
 
     
@@ -1819,6 +1823,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../model-performance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Model Performance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -2076,6 +2108,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tidy-leaders/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tidy Leaders
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2236,24 +2296,24 @@
   
 
 
-<h1 id="profiler">Profiler<a class="headerlink" href="#profiler" title="Anchor link to this section">¶</a></h1>
+<h1 id="addin-profiler">Addin Profiler<a class="headerlink" href="#addin-profiler" title="Anchor link to this section">¶</a></h1>
 <p><strong>WIP</strong></p>
 <h2 id="what-it-is-for">What it is for<a class="headerlink" href="#what-it-is-for" title="Anchor link to this section">¶</a></h2>
 <p>See which SDX tools take the most time across a Revit session or recent history. For example, turn profiling on before a batch task, then use the ranking to find slow tools.</p>
 <h2 id="important-notes">Important Notes<a class="headerlink" href="#important-notes" title="Anchor link to this section">¶</a></h2>
 <div class="admonition note">
 <p class="admonition-title">What the timings include</p>
-<p>Profiler measures elapsed time from the start of an SDX command until it returns. This includes Revit processing and time spent in dialogs or selections that keep the command open; it is not just transaction time. For example, Batch Link Files can take longer when Revit needs more time to link the files. Work that continues after the command returns, such as using a window it opened, is not included.</p>
+<p>Addin Profiler measures from the start of an SDX command until its first SDX window is rendered or Revit is about to show a dialog. For a command that shows no window or dialog, it measures until the command returns. Time spent using a window or responding to a dialog is excluded. The timing therefore shows how long the tool takes to become ready, not how long someone leaves it open. Older command-duration records are excluded because they included interaction time and cannot be compared.</p>
 </div>
 <h2 id="before-you-start">Before you start<a class="headerlink" href="#before-you-start" title="Anchor link to this section">¶</a></h2>
 <ul>
-<li>Profiler is a developer tool, available only on the Preview update channel and hidden by default. Enable it under <strong>Preferences</strong> &gt; <strong>Tools</strong> if necessary.</li>
+<li>Addin Profiler is a developer tool, available only on the Preview update channel. It is hidden by default: turn it on in the <strong>Tools</strong> section of <strong>Preferences</strong> to show its ribbon button.</li>
 <li>Profiling is off by default. Open the dashboard and switch <strong>Profiling OFF</strong> to <strong>Profiling ON</strong> before using the tools you want to measure.</li>
 <li>The profiler records locally under <code>%AppData%\SDX\Profiler</code>. It does not need a model selection and does not change project elements.</li>
 </ul>
 <h2 id="step-by-step">Step by step<a class="headerlink" href="#step-by-step" title="Anchor link to this section">¶</a></h2>
 <ol>
-<li>On the SDX tab, open the <strong>Developer</strong> panel and click <strong>Profiler</strong>.</li>
+<li>On the SDX tab, click <strong>Addin Profiler</strong>, or click its tile in the <strong>Tools</strong> section of <strong>Preferences</strong>.</li>
 <li>Switch <strong>Profiling OFF</strong> to <strong>Profiling ON</strong>. Run the SDX tools you want to measure.</li>
 <li>Keep <strong>Live</strong> checked to update the ranking as runs finish, or clear <strong>Live</strong> and click <strong>Refresh</strong> when you want to update it manually.</li>
 <li>Review the ranking and the <strong>Runs</strong>, <strong>Total</strong>, <strong>Share</strong>, <strong>Median</strong>, <strong>p95</strong>, <strong>Max</strong>, and <strong>Verdict</strong> columns.</li>
@@ -2261,7 +2321,7 @@
 <li>Click <strong>Clear view</strong> to hide records currently in the selected view. This does not delete the log files.</li>
 </ol>
 <figure>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/profiler/01-dashboard.png" data-desc-position="bottom"><img alt="Profiler dashboard with headline cards, a ranked bar chart, and a table of runs, total time, share, median, p95, max and verdict for sample tools" class="shot" src="../../assets/profiler/01-dashboard.png"></a>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/profiler/01-dashboard.png" data-desc-position="bottom"><img alt="Addin Profiler dashboard with headline cards, a ranked bar chart, and a table of runs, total time, share, median, p95, max and verdict for sample tools" class="shot" src="../../assets/profiler/01-dashboard.png"></a>
   </p>
 <figcaption>
 <p>Callout <span class="mk">2</span>: switch profiling on; <span class="mk">3</span>: keep <strong>Live</strong> checked or refresh manually; <span class="mk">5</span>: switch between <strong>Session</strong> and <strong>Load history</strong>; <span class="mk">4</span>: review the ranking and its columns; <span class="mk">6</span>: clear the view. The data shown is sample data.</p>
@@ -2305,7 +2365,7 @@
 <tr>
 <td><strong>Open log folder</strong></td>
 <td>Not applicable</td>
-<td>Opens the local Profiler data folder in File Explorer.</td>
+<td>Opens the local Addin Profiler data folder in File Explorer.</td>
 </tr>
 <tr>
 <td><strong>Clear view</strong></td>
@@ -2316,7 +2376,7 @@
 </table>
 <h2 id="what-you-will-see">What you will see<a class="headerlink" href="#what-you-will-see" title="Anchor link to this section">¶</a></h2>
 <p>The headline cards show the highest per-tool total, total time across tools, run count, longest single run, and number of tools rated <strong>Slow</strong> or <strong>Critical</strong>. The ranking is sorted by total time.</p>
-<p>The dashboard reports command-level durations, not internal phase timings. Profiler excludes its own launch from the ranking.</p>
+<p>The dashboard reports tool-readiness durations, not internal phase timings. Addin Profiler excludes its own launch and older interaction-inclusive records from the ranking.</p>
 <table>
 <thead>
 <tr>
@@ -2370,7 +2430,7 @@
 <h2 id="related-tools">Related tools<a class="headerlink" href="#related-tools" title="Anchor link to this section">¶</a></h2>
 <ul>
 <li><a href="../preferences/">Preferences</a></li>
-<li><a href="../model-health/">Model Health</a></li>
+<li><a href="../model-health/">Model Hygiene</a></li>
 </ul>
 
 
@@ -2424,13 +2484,13 @@
         
         
           
-          <a href="../detail-lines-length/" class="md-footer__link md-footer__link--next" aria-label="Next: Detail Lines Length">
+          <a href="../model-performance/" class="md-footer__link md-footer__link--next" aria-label="Next: Model Performance">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Detail Lines Length
+                Model Performance
               </div>
             </div>
             <div class="md-footer__button md-icon">

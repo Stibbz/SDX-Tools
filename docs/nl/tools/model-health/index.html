@@ -22,11 +22,11 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Model Health - SDX Tools</title>
+        <title>Model Hygiene - SDX Tools</title>
       
     
     
@@ -54,7 +54,7 @@
     
       <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -89,7 +89,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#model-health" class="md-skip">
+        <a href="#model-hygiene" class="md-skip">
           Ga naar inhoud
         </a>
       
@@ -125,7 +125,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Model Health
+              Model Hygiene
             
           </span>
         </div>
@@ -908,6 +908,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1617,7 +1621,7 @@
   <span class="md-ellipsis">
     
   
-    Model Health
+    Model Hygiene
   
 
     
@@ -1635,7 +1639,7 @@
   <span class="md-ellipsis">
     
   
-    Model Health
+    Model Hygiene
   
 
     
@@ -1827,7 +1831,35 @@
   <span class="md-ellipsis">
     
   
-    Profiler
+    Addin Profiler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../model-performance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Model Performance
   
 
     
@@ -2093,6 +2125,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tidy-leaders/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tidy Leaders
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2270,29 +2330,29 @@
   
 
 
-<h1 id="model-health">Model Health<a class="headerlink" href="#model-health" title="Anchor link to this section">¶</a></h1>
+<h1 id="model-hygiene">Model Hygiene<a class="headerlink" href="#model-hygiene" title="Anchor link to this section">¶</a></h1>
 <p><strong>Unfinished</strong></p>
 <h2 id="omschrijving">Omschrijving<a class="headerlink" href="#omschrijving" title="Anchor link to this section">¶</a></h2>
 <p>Controleer een projectmodel op classificatie, weergave- en bladproblemen, modelintegriteit, coordinaten, links en worksets. Gebruik de tool bijvoorbeeld om niet-vastgepinde verwijzingen of weergaven op bladen zonder template te vinden.</p>
 <h2 id="voordat-je-begint">Voordat je begint<a class="headerlink" href="#voordat-je-begint" title="Anchor link to this section">¶</a></h2>
 <ul>
-<li>Open een projectmodel. Model Health werkt niet in een familydocument.</li>
+<li>Open een projectmodel. Model Hygiene werkt niet in een familydocument.</li>
 <li>Alleen beschikbaar via het Preview-updatekanaal en standaard verborgen. Schakel de tool in via <strong>Preferences</strong> &gt; <strong>Tools</strong> als deze niet op het SDX-tabblad staat.</li>
-<li>Je hoeft geen elementen te selecteren. Model Health opent als een modeless dashboard; de checks en acties <strong>Select</strong>/<strong>Zoom</strong> communiceren met Revit terwijl het venster open blijft.</li>
+<li>Je hoeft geen elementen te selecteren. Model Hygiene opent als een modeless dashboard; de checks en acties <strong>Select</strong>/<strong>Zoom</strong> communiceren met Revit terwijl het venster open blijft.</li>
 <li>Sommige checks vereisen instellingen. <strong>Worksets</strong> heeft bijvoorbeeld worksetrollen nodig en <strong>Location &amp; required parameters</strong> heeft vereiste-parameterregels nodig. Als instellingen ontbreken, verwijst het dashboard naar de juiste instellingen.</li>
 </ul>
 <h2 id="stap-voor-stap">Stap voor stap<a class="headerlink" href="#stap-voor-stap" title="Anchor link to this section">¶</a></h2>
 <ol>
-<li>Klik op het SDX-tabblad in het paneel <strong>Manage</strong> op <strong>Model Health</strong>.</li>
+<li>Klik op het SDX-tabblad in het paneel <strong>Manage</strong> op <strong>Model Hygiene</strong>.</li>
 <li>Bekijk het overzicht. Als er geen opgeslagen resultaten zijn en <strong>Preview a model that has no saved results</strong> is ingeschakeld, voert het dashboard automatisch een alleen-lezen preview uit. Klik anders op <strong>Run checks</strong>.</li>
 <li>Open een check vanuit een overzichtsrij of uit de checklist. Bekijk de bevindingen en de uitleg <strong>How to fix</strong>. De checks zijn gegroepeerd onder <strong>Classification</strong>, <strong>Views &amp; sheets</strong>, <strong>Model integrity</strong>, <strong>Coordinates &amp; links</strong> en <strong>Worksets</strong>.</li>
 <li>Gebruik bij een bevinding <strong>Select</strong> of <strong>Zoom</strong> om deze in Revit te vinden. Sommige resultatentabellen bieden acties zoals <strong>Open sheet</strong> of <strong>Open Worksets</strong>.</li>
 <li>Controleer een voorgestelde waarde voordat je deze wijzigt. Bewerk bijvoorbeeld assembly codes en klik daarna op <strong>Apply codes</strong>; ga er niet van uit dat elke bevinding automatisch wordt opgelost.</li>
 <li>Open <strong>Settings</strong> van het dashboard om het algemene gedrag te wijzigen. Open <strong>Settings</strong> van een sectie om checkregels te wijzigen. Bewerk de waarden en klik op <strong>Save settings</strong>. Klik op <strong>Discard edits</strong> om niet-opgeslagen wijzigingen van checkinstellingen te verwerpen.</li>
-<li>Voer de betreffende check opnieuw uit nadat je model- of regelwijzigingen hebt gemaakt. Model Health markeert oude resultaten als verouderd wanneer relevante wijzigingen worden gedetecteerd.</li>
+<li>Voer de betreffende check opnieuw uit nadat je model- of regelwijzigingen hebt gemaakt. Model Hygiene markeert oude resultaten als verouderd wanneer relevante wijzigingen worden gedetecteerd.</li>
 </ol>
 <figure>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/model-health/01-pinning-findings.png" data-desc-position="bottom"><img alt="Model Health met de check Pinned references geopend, met gegroepeerde bevindingen en Select-acties." class="shot" src="../../../assets/model-health/01-pinning-findings.png"></a>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/model-health/01-pinning-findings.png" data-desc-position="bottom"><img alt="Model Hygiene met de check Pinned references geopend, met gegroepeerde bevindingen en Select-acties." class="shot" src="../../../assets/model-health/01-pinning-findings.png"></a>
   </p>
 <figcaption>
 <p><span class="mk">3</span> Open een check om de bevindingen te bekijken. <span class="mk">4</span> Gebruik Select of Zoom om een bevinding in Revit te vinden.</p>
@@ -2347,7 +2407,7 @@
 <li><strong>Coordinates &amp; links:</strong> Coordinates; Linked models; Pinned references; CAD &amp; point-cloud inventory.</li>
 <li><strong>Worksets:</strong> Worksets; Workset hygiene.</li>
 </ul>
-<p>Een preview is alleen-lezen en wordt niet opgeslagen. Resultaten van <strong>Run checks</strong> worden expliciet in het projectmodel opgeslagen. Model Health herstelt bevindingen niet automatisch. Sommige expliciete acties, zoals <strong>Apply codes</strong>, <strong>Rename</strong> of het isoleren van een duplicaatgroep, wijzigen het model via Revit-transacties.</p>
+<p>Een preview is alleen-lezen en wordt niet opgeslagen. Resultaten van <strong>Run checks</strong> worden expliciet in het projectmodel opgeslagen. Model Hygiene herstelt bevindingen niet automatisch. Sommige expliciete acties, zoals <strong>Apply codes</strong>, <strong>Rename</strong> of het isoleren van een duplicaatgroep, wijzigen het model via Revit-transacties.</p>
 <h2 id="tips-en-voorbeelden">Tips en voorbeelden<a class="headerlink" href="#tips-en-voorbeelden" title="Anchor link to this section">¶</a></h2>
 <ul>
 <li>Begin met het overzicht en open eerst een sectie waarvoor instellingen nodig zijn.</li>

@@ -22,11 +22,11 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Model Health - SDX Tools</title>
+        <title>Model Hygiene - SDX Tools</title>
       
     
     
@@ -54,7 +54,7 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -89,7 +89,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#model-health" class="md-skip">
+        <a href="#model-hygiene" class="md-skip">
           Skip to content
         </a>
       
@@ -125,7 +125,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Model Health
+              Model Hygiene
             
           </span>
         </div>
@@ -908,6 +908,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1617,7 +1621,7 @@
   <span class="md-ellipsis">
     
   
-    Model Health
+    Model Hygiene
   
 
     
@@ -1635,7 +1639,7 @@
   <span class="md-ellipsis">
     
   
-    Model Health
+    Model Hygiene
   
 
     
@@ -1827,7 +1831,35 @@
   <span class="md-ellipsis">
     
   
-    Profiler
+    Addin Profiler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../model-performance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Model Performance
   
 
     
@@ -2093,6 +2125,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tidy-leaders/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tidy Leaders
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2270,29 +2330,29 @@
   
 
 
-<h1 id="model-health">Model Health<a class="headerlink" href="#model-health" title="Anchor link to this section">¶</a></h1>
+<h1 id="model-hygiene">Model Hygiene<a class="headerlink" href="#model-hygiene" title="Anchor link to this section">¶</a></h1>
 <p><strong>Unfinished</strong></p>
 <h2 id="what-it-is-for">What it is for<a class="headerlink" href="#what-it-is-for" title="Anchor link to this section">¶</a></h2>
 <p>Review a project model for classification, view and sheet issues, model integrity, coordinates, links, and worksets. For example, use it to find unpinned references or views on sheets that have no template.</p>
 <h2 id="before-you-start">Before you start<a class="headerlink" href="#before-you-start" title="Anchor link to this section">¶</a></h2>
 <ul>
-<li>Open a project model. Model Health does not run in a family document.</li>
+<li>Open a project model. Model Hygiene does not run in a family document.</li>
 <li>Available only on the Preview update channel and hidden by default. Enable it under <strong>Preferences</strong> &gt; <strong>Tools</strong> if it is not on the SDX tab.</li>
-<li>You do not need to select elements. Model Health opens as a modeless dashboard; its checks and <strong>Select</strong>/<strong>Zoom</strong> actions communicate with Revit while the window stays open.</li>
+<li>You do not need to select elements. Model Hygiene opens as a modeless dashboard; its checks and <strong>Select</strong>/<strong>Zoom</strong> actions communicate with Revit while the window stays open.</li>
 <li>Some checks need setup. For example, <strong>Worksets</strong> needs role-to-workset assignments, and <strong>Location &amp; required parameters</strong> needs required-parameter rules. The dashboard links to the relevant settings when setup is missing.</li>
 </ul>
 <h2 id="step-by-step">Step by step<a class="headerlink" href="#step-by-step" title="Anchor link to this section">¶</a></h2>
 <ol>
-<li>On the SDX tab, click <strong>Model Health</strong> in the <strong>Manage</strong> panel.</li>
+<li>On the SDX tab, click <strong>Model Hygiene</strong> in the <strong>Manage</strong> panel.</li>
 <li>Review the overview. If this model has no saved results and <strong>Preview a model that has no saved results</strong> is enabled, the dashboard runs a read-only preview automatically. Otherwise, click <strong>Run checks</strong>.</li>
 <li>Open a check from its overview row or from the check list. Read its findings and the <strong>How to fix</strong> guidance. Checks are grouped under <strong>Classification</strong>, <strong>Views &amp; sheets</strong>, <strong>Model integrity</strong>, <strong>Coordinates &amp; links</strong>, and <strong>Worksets</strong>.</li>
 <li>Use <strong>Select</strong> or <strong>Zoom</strong> on a finding to locate it in Revit. Some result tables provide actions such as <strong>Open sheet</strong> or <strong>Open Worksets</strong>.</li>
 <li>For a finding that can be changed in the dashboard, review the suggested value first. For example, edit assembly codes and then click <strong>Apply codes</strong>; do not assume every finding is automatically fixed.</li>
 <li>To change dashboard behavior, open the dashboard <strong>Settings</strong> and change its general options. To change a check's rules, open that section's <strong>Settings</strong>, edit the values, and click <strong>Save settings</strong>. Click <strong>Discard edits</strong> to abandon unsaved check-setting changes.</li>
-<li>Run the affected check again after making model or rule changes. Model Health marks old results as outdated when it detects relevant changes.</li>
+<li>Run the affected check again after making model or rule changes. Model Hygiene marks old results as outdated when it detects relevant changes.</li>
 </ol>
 <figure>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/model-health/01-pinning-findings.png" data-desc-position="bottom"><img alt="Model Health with the Pinned references check open, showing grouped findings and Select actions." class="shot" src="../../assets/model-health/01-pinning-findings.png"></a>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../assets/model-health/01-pinning-findings.png" data-desc-position="bottom"><img alt="Model Hygiene with the Pinned references check open, showing grouped findings and Select actions." class="shot" src="../../assets/model-health/01-pinning-findings.png"></a>
   </p>
 <figcaption>
 <p><span class="mk">3</span> Open a check to review its findings. <span class="mk">4</span> Use Select or Zoom to locate a finding in Revit.</p>
@@ -2347,7 +2407,7 @@
 <li><strong>Coordinates &amp; links:</strong> Coordinates; Linked models; Pinned references; CAD &amp; point-cloud inventory.</li>
 <li><strong>Worksets:</strong> Worksets; Workset hygiene.</li>
 </ul>
-<p>A preview is read-only and not stored. Explicit <strong>Run checks</strong> results are saved in the project model. Model Health does not automatically repair the findings. Some explicit actions, such as <strong>Apply codes</strong>, <strong>Rename</strong>, or isolating a duplicate group, change the model and use Revit transactions.</p>
+<p>A preview is read-only and not stored. Explicit <strong>Run checks</strong> results are saved in the project model. Model Hygiene does not automatically repair the findings. Some explicit actions, such as <strong>Apply codes</strong>, <strong>Rename</strong>, or isolating a duplicate group, change the model and use Revit transactions.</p>
 <h2 id="tips-and-examples">Tips and examples<a class="headerlink" href="#tips-and-examples" title="Anchor link to this section">¶</a></h2>
 <ul>
 <li>Start with the overview, then open any section that needs setup before running that check.</li>

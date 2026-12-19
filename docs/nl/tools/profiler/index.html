@@ -11,7 +11,7 @@
         <link rel="prev" href="../template-activity-checker/">
       
       
-        <link rel="next" href="../detail-lines-length/">
+        <link rel="next" href="../model-performance/">
       
       
         
@@ -22,11 +22,11 @@
       
       
       <link rel="icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Profiler - SDX Tools</title>
+        <title>Addin Profiler - SDX Tools</title>
       
     
     
@@ -54,7 +54,7 @@
     
       <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -89,7 +89,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#profiler" class="md-skip">
+        <a href="#addin-profiler" class="md-skip">
           Ga naar inhoud
         </a>
       
@@ -125,7 +125,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Profiler
+              Addin Profiler
             
           </span>
         </div>
@@ -908,6 +908,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1608,7 +1612,7 @@
   <span class="md-ellipsis">
     
   
-    Model Health
+    Model Hygiene
   
 
     
@@ -1673,7 +1677,7 @@
   <span class="md-ellipsis">
     
   
-    Profiler
+    Addin Profiler
   
 
     
@@ -1691,7 +1695,7 @@
   <span class="md-ellipsis">
     
   
-    Profiler
+    Addin Profiler
   
 
     
@@ -1819,6 +1823,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../model-performance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Model Performance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -2076,6 +2108,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tidy-leaders/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tidy Leaders
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -2236,24 +2296,24 @@
   
 
 
-<h1 id="profiler">Profiler<a class="headerlink" href="#profiler" title="Anchor link to this section">¶</a></h1>
+<h1 id="addin-profiler">Addin Profiler<a class="headerlink" href="#addin-profiler" title="Anchor link to this section">¶</a></h1>
 <p><strong>WIP</strong></p>
 <h2 id="omschrijving">Omschrijving<a class="headerlink" href="#omschrijving" title="Anchor link to this section">¶</a></h2>
 <p>Bekijk welke SDX-tools de meeste tijd kosten tijdens een Revit-sessie of in recente geschiedenis. Schakel profiling bijvoorbeeld in voordat je een batchtaak uitvoert en gebruik daarna de rangschikking om trage tools te vinden.</p>
 <h2 id="belangrijke-opmerkingen">Belangrijke opmerkingen<a class="headerlink" href="#belangrijke-opmerkingen" title="Anchor link to this section">¶</a></h2>
 <div class="admonition note">
 <p class="admonition-title">Wat de tijdmetingen omvatten</p>
-<p>Profiler meet de verstreken tijd vanaf de start van een SDX-opdracht totdat deze terugkeert. Revit-verwerking en tijd in dialoogvensters of selecties die de opdracht openhouden tellen mee; het is dus niet alleen transactietijd. Batch Link Files kan bijvoorbeeld langer duren als Revit meer tijd nodig heeft om bestanden te koppelen. Werk dat doorgaat nadat de opdracht is teruggekeerd, zoals het gebruiken van een geopend venster, telt niet mee.</p>
+<p>Addin Profiler meet vanaf de start van een SDX-opdracht totdat het eerste SDX-venster is getekend of Revit op het punt staat een dialoogvenster te tonen. Als een opdracht geen venster of dialoog toont, wordt gemeten tot de opdracht terugkeert. Tijd waarin iemand een venster gebruikt of op een dialoog reageert, telt niet mee. De meting toont dus hoe lang het duurt voordat de tool klaar is, niet hoe lang iemand het venster open laat. Oudere opdrachtmetingen worden uitgesloten omdat ze interactietijd bevatten en niet vergelijkbaar zijn.</p>
 </div>
 <h2 id="voordat-je-begint">Voordat je begint<a class="headerlink" href="#voordat-je-begint" title="Anchor link to this section">¶</a></h2>
 <ul>
-<li>Profiler is een ontwikkelaarstool, alleen beschikbaar via het Preview-updatekanaal en standaard verborgen. Schakel deze zo nodig in via <strong>Preferences</strong> &gt; <strong>Tools</strong>.</li>
+<li>Addin Profiler is een ontwikkelaarstool, alleen beschikbaar via het Preview-updatekanaal. De tool is standaard verborgen: zet hem aan in het gedeelte <strong>Tools</strong> van <strong>Preferences</strong> om de ribbon-knop te tonen.</li>
 <li>Profiling staat standaard uit. Open het dashboard en schakel <strong>Profiling OFF</strong> in naar <strong>Profiling ON</strong> voordat je de tools uitvoert die je wilt meten.</li>
 <li>De profiler bewaart gegevens lokaal in <code>%AppData%\SDX\Profiler</code>. Je hoeft geen modelselectie te maken en de tool wijzigt geen projectelementen.</li>
 </ul>
 <h2 id="stap-voor-stap">Stap voor stap<a class="headerlink" href="#stap-voor-stap" title="Anchor link to this section">¶</a></h2>
 <ol>
-<li>Open op het SDX-tabblad het paneel <strong>Developer</strong> en klik op <strong>Profiler</strong>.</li>
+<li>Klik op het SDX-tabblad op <strong>Addin Profiler</strong>, of klik op de tegel in het gedeelte <strong>Tools</strong> van <strong>Preferences</strong>.</li>
 <li>Schakel <strong>Profiling OFF</strong> in naar <strong>Profiling ON</strong>. Voer de SDX-tools uit die je wilt meten.</li>
 <li>Laat <strong>Live</strong> aangevinkt om de rangschikking bij te werken wanneer tools klaar zijn, of vink <strong>Live</strong> uit en klik op <strong>Refresh</strong> om handmatig bij te werken.</li>
 <li>Bekijk de rangschikking en de kolommen <strong>Runs</strong>, <strong>Total</strong>, <strong>Share</strong>, <strong>Median</strong>, <strong>p95</strong>, <strong>Max</strong> en <strong>Verdict</strong>.</li>
@@ -2261,7 +2321,7 @@
 <li>Klik op <strong>Clear view</strong> om gegevens te verbergen die op dat moment in de geselecteerde weergave staan. De logbestanden worden niet verwijderd.</li>
 </ol>
 <figure>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/profiler/01-dashboard.png" data-desc-position="bottom"><img alt="Profiler-dashboard met overzichtskaarten, een gerangschikt staafdiagram en een tabel met runs, totale tijd, aandeel, mediaan, p95, max en verdict voor voorbeeldtools" class="shot" src="../../../assets/profiler/01-dashboard.png"></a>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../assets/profiler/01-dashboard.png" data-desc-position="bottom"><img alt="Addin Profiler-dashboard met overzichtskaarten, een gerangschikt staafdiagram en een tabel met runs, totale tijd, aandeel, mediaan, p95, max en verdict voor voorbeeldtools" class="shot" src="../../../assets/profiler/01-dashboard.png"></a>
   </p>
 <figcaption>
 <p>Callout <span class="mk">2</span>: schakel profiling in; <span class="mk">3</span>: laat <strong>Live</strong> aangevinkt of werk handmatig bij; <span class="mk">5</span>: wissel tussen <strong>Session</strong> en <strong>Load history</strong>; <span class="mk">4</span>: bekijk de rangschikking en de kolommen; <span class="mk">6</span>: wis de weergave. De getoonde gegevens zijn voorbeeldgegevens.</p>
@@ -2305,7 +2365,7 @@
 <tr>
 <td><strong>Open log folder</strong></td>
 <td>Niet van toepassing</td>
-<td>Opent de lokale Profiler-gegevensmap in Verkenner.</td>
+<td>Opent de lokale Addin Profiler-gegevensmap in Verkenner.</td>
 </tr>
 <tr>
 <td><strong>Clear view</strong></td>
@@ -2316,7 +2376,7 @@
 </table>
 <h2 id="wat-je-ziet">Wat je ziet<a class="headerlink" href="#wat-je-ziet" title="Anchor link to this section">¶</a></h2>
 <p>De tegels tonen de tool met de hoogste totale tijd, de totale tijd van alle tools, het aantal runs, de langste enkele run en het aantal tools met de beoordeling <strong>Slow</strong> of <strong>Critical</strong>. De rangschikking is gesorteerd op totale tijd.</p>
-<p>Het dashboard toont opdrachttijden, geen interne fasetijden. Profiler sluit het openen van het eigen venster uit van de rangschikking.</p>
+<p>Het dashboard toont tijden tot de tool klaar is, geen interne fasetijden. Addin Profiler sluit het openen van het eigen venster en oudere metingen inclusief interactietijd uit van de rangschikking.</p>
 <table>
 <thead>
 <tr>
@@ -2370,7 +2430,7 @@
 <h2 id="verwante-tools">Verwante tools<a class="headerlink" href="#verwante-tools" title="Anchor link to this section">¶</a></h2>
 <ul>
 <li><a href="../preferences/">Preferences</a></li>
-<li><a href="../model-health/">Model Health</a></li>
+<li><a href="../model-health/">Model Hygiene</a></li>
 </ul>
 
 
@@ -2424,13 +2484,13 @@
         
         
           
-          <a href="../detail-lines-length/" class="md-footer__link md-footer__link--next" aria-label="Volgende: Detail Lines Length">
+          <a href="../model-performance/" class="md-footer__link md-footer__link--next" aria-label="Volgende: Model Performance">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Volgende
               </span>
               <div class="md-ellipsis">
-                Detail Lines Length
+                Model Performance
               </div>
             </div>
             <div class="md-footer__button md-icon">
